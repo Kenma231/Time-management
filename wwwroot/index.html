@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ЭКРАН 1: ВХОД И РЕГИСТРАЦИЯ -->
+    <div id="auth-screen" class="container">
+        <h1>Добро пожаловать</h1>
+        <div class="auth-box">
+            <h2>Вход</h2>
+            <input type="email" id="login-email" placeholder="Email">
+            <input type="password" id="login-password" placeholder="Пароль">
+            <button onclick="login()">Войти</button>
+
+            <hr>
+
+            <h2>Регистрация</h2>
+            <input type="text" id="reg-name" placeholder="Ваше имя">
+            <input type="email" id="reg-email" placeholder="Email">
+            <input type="password" id="reg-password" placeholder="Пароль">
+            <button onclick="register()">Зарегистрироваться</button>
+        </div>
+    </div>
+
+    <!-- ЭКРАН 2: РАБОЧАЯ ОБЛАСТЬ (Скрыт по умолчанию) -->
+    <div id="app-screen" class="container hidden">
+        <header>
+            <h1>Мои Задачи</h1>
+            <div>
+                <span id="user-name-display"></span>
+                <button onclick="logout()" class="logout-btn">Выйти</button>
+            </div>
+        </header>
+
+        <div class="task-creation">
+            <h2>Новая задача</h2>
+            <input type="text" id="task-title" placeholder="Название задачи">
+            <input type="text" id="task-desc" placeholder="Описание (необязательно)">
+            <select id="task-priority">
+                <option value="low">Низкий приоритет</option>
+                <option value="medium" selected>Средний приоритет</option>
+                <option value="high">Высокий приоритет</option>
+            </select>
+            <button onclick="createTask()">Добавить задачу</button>
+        </div>
+
+        <div class="tasks-list">
+            <h2>Список дел</h2>
+            <div id="tasks-container"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

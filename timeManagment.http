@@ -1,0 +1,6 @@
+@timeManagment_HostAddress = http://localhost:5080
+
+GET {{timeManagment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
